@@ -263,7 +263,7 @@ h5 {
 .search-icon-top{
   width: 40%;
 }
-.search-icon-top FaSearch {
+.search-icon-top .search-icon {
   width: 25px;
   height: 25px;
   position: absolute;
@@ -271,11 +271,12 @@ h5 {
   color: rgba(0, 0, 0, 0.4);
   left: 16px;
   top: 50%;
-  transform: translatey(-50%);
+  transform: translateY(-50%);
   display: flex;
   align-items: center;
   justify-content: center;
 }
+
 .mobile-input{
   position: relative;
 }
@@ -845,26 +846,23 @@ justify-content: space-between;
   left: 0;
   height: 100%;
 }
-.banner-image-blog img{
+.banner-image-blog img {
   width: 100%;
   height: 100% !important;
   object-fit: cover ;
 }
 .banner--section .slick-next{
-right: 15px;
-
-z-index: 5;
+  right: 15px;
+  z-index: 5;
 }
 .banner--section .slick-prev{
   z-index: 5;
   left: 15px;
   }
   .banner--section .slick-prev:before{
-color: white;
+    color: white;
   }
   
-
-
 .banner--section .inner-box {
   max-width: 900px;
   z-index: 10;
@@ -890,28 +888,6 @@ color: white;
 .banner--section {
   position: relative;
 }
-
-/* .banner--section::before,
-.banner--section::after {
-  position: absolute;
-  top: -38px;
-  content: "";
-  z-index: 4;
-  left: 0;
-  width: 100%;
-  height: 95px;
-  background-image: url(https://nouthemes.net/html/bakery/images/background/down.png);
-  background-repeat: repeat-x;
-  background-size: inherit;
-}
-
-.banner--section::after {
-  top: inherit;
-  bottom: -20px;
-  background-image: url(https://nouthemes.net/html/bakery/images/background/up.png);
-} */
-
-
 /* end */
 
 @media (max-width: 767px) {

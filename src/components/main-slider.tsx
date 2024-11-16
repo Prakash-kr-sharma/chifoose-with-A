@@ -1,39 +1,64 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import mainbanner from '@assets/images/banner/main-banner.jpg';
 import 'swiper/css';
 import 'swiper/css/navigation';
 import { Navigation } from 'swiper/modules';
 
-const MainSlider: React.FC = () => {
+interface SliderData {
+  image: string;
+  heading: string;
+  text: string;
+  buttonLink: string;
+}
+
+interface MainSliderProps {
+  imageData: SliderData[]; // Array of slide data objects
+}
+
+const MainSlider: React.FC<MainSliderProps> = ({ imageData }) => {
+
   const handleSlideChange = () => {
     console.log('Slide changed');
   };
 
   const handleSwiperInit = (swiper: any) => {
-    console.log(swiper);
+    console.log('Swiper initialized:', swiper);
   };
 
   return (
-    <>
-      <Swiper navigation={true} modules={[Navigation]} className="mySwiper"
-       spaceBetween={50}   // Space between slides
-       slidesPerView={1}   // Number of slides to show at once
-       onSlideChange={handleSlideChange}  // Callback for slide change event
-       onSwiper={handleSwiperInit}        // Callback for Swiper initialization event
-       loop={true}
-        >
-      <SwiperSlide>
-        <img src={mainbanner} alt="Slide 1" />
-      </SwiperSlide>
-      <SwiperSlide>
-      <img src={mainbanner} alt="Slide 3" />
-      </SwiperSlide>
-      <SwiperSlide>
-        <img src={mainbanner} alt="Slide 3" />
-      </SwiperSlide>
+    <div className="banner--section">
+      <Swiper
+        navigation={true}
+        modules={[Navigation]}
+        className="mySwiper"
+        spaceBetween={50}
+        slidesPerView={1}
+        onSlideChange={handleSlideChange}
+        onSwiper={handleSwiperInit}
+        loop={true}
+      >
+        {imageData.map((slide, index) => (
+          <SwiperSlide key={index} className="inner-slider-banner">
+            <div className="banner-image-blog">
+              <img src={slide.image} alt={`Banner ${index + 1}`} />
+            </div>
+            <div>
+              <div className="inner-box text-center position-relative">
+                <div className="main-title">
+                  <h1 className="text-white">{slide.heading}</h1>
+                  <p className="text-white mt-4 font-22 mb-4">{slide.text}</p>
+                  <div className="button-group mt-5">
+                    <a href={slide.buttonLink} className="primary-button">
+                      ORDER NOW
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </SwiperSlide>
+        ))}
       </Swiper>
-    </>
+    </div>
   );
 };
 

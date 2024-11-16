@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { Offcanvas } from 'react-bootstrap';
 import { Link } from 'react-router-dom';
-import { FaTachometerAlt, FaCog, FaQuestionCircle } from 'react-icons/fa';
 import CollapsibleMenuItem from './CollapsibleMenuItem';
 
 interface SideNavComponentProps {
@@ -31,7 +30,7 @@ const SideNavComponent: React.FC<SideNavComponentProps> = ({ show, handleClose }
         <ul className="list-unstyled">
           <CollapsibleMenuItem
             title="Dashboard"
-            icon={<FaTachometerAlt className="me-2" />}
+            icon={<i className="me-2" ></i>}
             isOpen={openMenu === 'dashboard'}
             onToggle={() => handleToggleMenu('dashboard')}
           >
@@ -46,7 +45,7 @@ const SideNavComponent: React.FC<SideNavComponentProps> = ({ show, handleClose }
 
           <CollapsibleMenuItem
             title="Settings"
-            icon={<FaCog className="me-2" />}
+            icon={<i className="me-2" ></i>}
             isOpen={openMenu === 'settings'}
             onToggle={() => handleToggleMenu('settings')}
           >
@@ -55,7 +54,7 @@ const SideNavComponent: React.FC<SideNavComponentProps> = ({ show, handleClose }
             <li><Link to="/settings/security">Security</Link></li>
           </CollapsibleMenuItem>
 
-          <li><Link to="/help"><FaQuestionCircle className="me-2" /> Help</Link></li>
+          <li><Link to="/help"><i className="me-2" ></i> Help</Link></li>
         </ul>
       </Offcanvas.Body>
     </Offcanvas>

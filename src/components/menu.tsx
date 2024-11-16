@@ -1,59 +1,31 @@
 import React, { useState } from 'react';
-import { FaBars } from 'react-icons/fa';
-import { FaSearch } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import SideNavComponent from '@components/side-nav';
 import logo from '@assets/images/logo.png';
 import stickyLogo from '@assets/images/sticky-logo.png';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faMagnifyingGlass } from '@fortawesome/free-solid-svg-icons';
+import { faBasketShopping } from '@fortawesome/free-solid-svg-icons';
+import { faUser } from '@fortawesome/free-solid-svg-icons';
+import  UserLogin  from '@pages/user-login/UserLogin';
 
 const MenuLayout: React.FC = () => {
   const [showSideNav, setShowSideNav] = useState(false);
 
   const handleShow = () => setShowSideNav(true);
 
+  // #user Login Popup
+  const [showModal, setShowModal] = useState(false);
+
+  const ShowUserLogin = () => setShowModal(true);
+  const CloseUserLogin = () => setShowModal(false);
+
+    // #user Login Popup End
   return (
     <>
       <SideNavComponent show={showSideNav} handleClose={() => setShowSideNav(false)} />
 
-      {/* <header className="bg-dark text-white py-3">
-      <nav className="container-fluid d-flex justify-content-between align-items-center">
-          <FaBars 
-            onClick={handleShow} 
-            style={{ fontSize: '1.5rem', cursor: 'pointer' }} 
-            className="text-white d-block"
-          />
-
-          <ul className="nav d-none d-lg-flex">
-            <li className="nav-item">
-              <Link to="/" className="nav-link text-white">Home</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/Products" className="nav-link text-white">Product</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/product-detail" className="nav-link text-white">Product Detail</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/cart" className="nav-link text-white">Cart</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/order" className="nav-link text-white">Order</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/user-profile" className="nav-link text-white">User Profile</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/order-cancel" className="nav-link text-white">Order Cancel</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/thank-you" className="nav-link text-white">Thank you</Link>
-            </li>
-            <li className="nav-item">
-              <Link to="/login" className="nav-link text-white">Login</Link>
-            </li>
-          </ul>
-        </nav>
-      </header>  */}
+     
  <section className="backery-top-bar">
         <div className="container-fluid">
           <div className="row align-items-center">
@@ -157,7 +129,7 @@ const MenuLayout: React.FC = () => {
                 </ul>
               </nav>
 
-              <div className="open-nav-menu">
+              <div className="open-nav-menu"   onClick={handleShow} >
                 <span></span>
               </div>
             </div>
@@ -169,7 +141,7 @@ const MenuLayout: React.FC = () => {
                   className="form-control"
                   placeholder="Search for products..."
                 />
-                 <FaSearch className="search-icon" />
+                  <FontAwesomeIcon icon={faMagnifyingGlass} className="search-icon"/>
                 {/* <i className="fa-solid fa-magnifying-glass"></i> */}
               </div>
             </div>
@@ -177,23 +149,18 @@ const MenuLayout: React.FC = () => {
             <div className="carts-area">
               <div className="d-flex gap-2 justify-content-mobile align-items-center justify-content-end">
                 <div className="account-login mobile-none-account-login">
-                  <button
-                    type="button"
-                    className="border-0 p-0 bg-taransparent"
-                    data-bs-toggle="modal"
-                    data-bs-target="#exampleModal"
-                  >
-                    <Link to="#">
-                      <i className="fa-solid fa-user"></i>
-                    </Link>
-                  </button>
+                
+                  
+                    <FontAwesomeIcon icon={faUser} className="black-icon" onClick={ShowUserLogin} />
+                   
+                 
                 </div>
 
                 <div className="cart-items-icon">
                   <div className="d-block">
                     <div className="count-items-number">20</div>
                     <Link to="/cart">
-                      <i className="fa-solid fa-basket-shopping"></i>
+                      <FontAwesomeIcon icon={faBasketShopping} className="black-icon" />
                     </Link>
                   </div>
                 </div>
@@ -202,6 +169,7 @@ const MenuLayout: React.FC = () => {
           </div>
         </div>
       </header>
+      <UserLogin show={showModal} handleClose={CloseUserLogin} />
     </>
   );
 };

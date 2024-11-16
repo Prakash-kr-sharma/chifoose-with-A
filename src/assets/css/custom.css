@@ -1,12 +1,3 @@
-.swiper-slide img {
-    width: 100%;
-    height: 386px;
-    object-fit: cover;
-  }
-  /* MainSlider.css */
-.swiper-container {
-    position: relative;
-  }
   
   .swiper-button-prev,
   .swiper-button-next {
@@ -15,7 +6,6 @@
     z-index: 10;
     color: #fff; /* Arrow color */
     cursor: pointer;
-    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
     border-radius: 50%;
     padding: 10px;
     transform: translateY(-50%);
@@ -29,8 +19,8 @@
     right: 10px; /* Position on the right side */
   }
   
-  .swiper-button-prev:hover,
-  .swiper-button-next:hover {
-    background: rgba(0, 0, 0, 0.8); /* Darker background on hover */
+  .black-icon {
+    color: black;
+    font-size: 20px;
+    color: rgb(8, 8, 8);
   }
-  
