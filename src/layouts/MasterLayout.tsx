@@ -7,7 +7,7 @@ const MasterLayout: React.FC = () => {
   return (
     <div>
    <MenuLayout />
-      <main style={{ marginLeft: '1%', marginRight: '1%' }}>
+      <main>
         <Outlet />
       </main>
     </div>

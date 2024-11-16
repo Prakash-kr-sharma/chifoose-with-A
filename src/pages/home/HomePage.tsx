@@ -1,3 +1,4 @@
+import MainSlider from '@components/main-slider';
 import Table from '@components/Table';
 import React from 'react';
 
@@ -12,10 +13,13 @@ const HomePage: React.FC = () => {
   const columns = ['id', 'name', 'price'];
 
   return (
-    <div className="container mt-5">
+    <>
+    <MainSlider />
+    <div className="mt-5" style={{ marginLeft: '1%', marginRight: '1%' }}>
       <h1>Responsive Table with Pagination</h1>
       <Table data={data} columns={columns} itemsPerPage={10} />
     </div>
+    </>
   );
 };
 

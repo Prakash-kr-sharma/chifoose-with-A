@@ -263,7 +263,7 @@ h5 {
 .search-icon-top{
   width: 40%;
 }
-.search-icon-top i {
+.search-icon-top FaSearch {
   width: 25px;
   height: 25px;
   position: absolute;

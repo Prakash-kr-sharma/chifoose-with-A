@@ -1,0 +1,36 @@
+.swiper-slide img {
+    width: 100%;
+    height: 386px;
+    object-fit: cover;
+  }
+  /* MainSlider.css */
+.swiper-container {
+    position: relative;
+  }
+  
+  .swiper-button-prev,
+  .swiper-button-next {
+    position: absolute;
+    top: 50%;
+    z-index: 10;
+    color: #fff; /* Arrow color */
+    cursor: pointer;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    border-radius: 50%;
+    padding: 10px;
+    transform: translateY(-50%);
+  }
+  
+  .swiper-button-prev {
+    left: 10px; /* Position on the left side */
+  }
+  
+  .swiper-button-next {
+    right: 10px; /* Position on the right side */
+  }
+  
+  .swiper-button-prev:hover,
+  .swiper-button-next:hover {
+    background: rgba(0, 0, 0, 0.8); /* Darker background on hover */
+  }
+  

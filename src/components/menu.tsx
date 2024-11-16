@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { FaBars } from 'react-icons/fa';
+import { FaSearch } from 'react-icons/fa';
 import { Link } from 'react-router-dom';
 import SideNavComponent from '@components/side-nav';
 import logo from '@assets/images/logo.png';
@@ -82,7 +83,7 @@ const MenuLayout: React.FC = () => {
               </div>
               <div className="logo-h2 sticky-logo">
                 <Link to="/">
-                  <img src="{stickyLogo}" alt="logo" title="logo" />
+                  <img src={stickyLogo} alt="logo" title="logo" />
                 </Link>
               </div>
             </div>
@@ -168,7 +169,8 @@ const MenuLayout: React.FC = () => {
                   className="form-control"
                   placeholder="Search for products..."
                 />
-                <i className="fa-solid fa-magnifying-glass"></i>
+                 <FaSearch className="search-icon" />
+                {/* <i className="fa-solid fa-magnifying-glass"></i> */}
               </div>
             </div>
 
