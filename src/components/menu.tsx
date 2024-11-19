@@ -77,7 +77,7 @@ const MenuLayout: React.FC = () => {
                         <i className="fa-solid fa-arrow-left"></i>
                       </div>
                       <li className="menu-item">
-                        <Link to="/product-details">Product Details</Link>
+                        <Link to="/product-detail">Product Details</Link>
                       </li>
                       <li className="menu-item">
                         <Link to="/products-listings">Product Listing</Link>

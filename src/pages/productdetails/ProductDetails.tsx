@@ -1,8 +1,11 @@
 import React from 'react';
+import CustomerDetailsComponent from './CustomerReview';
 
 const ProductDetailsPage: React.FC = () => {
   return (
-      <h1>Product Details Page</h1>
+    <>
+      <CustomerDetailsComponent />
+    </>
   );
 };
 
