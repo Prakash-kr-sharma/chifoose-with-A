@@ -1,7 +1,10 @@
-import MainSlider from '@components/main-slider';
-import Table from '@components/Table';
-import mainbanner from '@assets/images/banner/main-banner.jpg';
 import React from 'react';
+
+import MainSlider from '@components/main-slider';
+import mainbanner from '@assets/images/banner/main-banner.jpg';
+import CakeComponent from './CakeComponent';
+import OfferHomeComponent from './HomeOfferComponent';
+import BestSellerComponent from './BestSeller';
 
 const imageData = [
   {
@@ -25,20 +28,23 @@ const imageData = [
 ];
 
 const HomePage: React.FC = () => {
-  const data = Array.from({ length: 100 }, (_, index) => ({
-    id: index + 1,
-    name: `Item ${index + 1}`,
-    price: `$${(index + 1) * 10}`,
-  }));
+  // const data = Array.from({ length: 100 }, (_, index) => ({
+  //   id: index + 1,
+  //   name: `Item ${index + 1}`,
+  //   price: `$${(index + 1) * 10}`,
+  // }));
 
-  const columns = ['id', 'name', 'price'];
+  // const columns = ['id', 'name', 'price'];
 
   return (
     <>
     <MainSlider imageData={imageData}/>
+    <BestSellerComponent />
+    <OfferHomeComponent />
+    <CakeComponent />
     <div className="mt-5" style={{ marginLeft: '1%', marginRight: '1%' }}>
-      <h1>Responsive Table with Pagination</h1>
-      <Table data={data} columns={columns} itemsPerPage={10} />
+      {/* <h1>Responsive Table with Pagination</h1>
+      <Table data={data} columns={columns} itemsPerPage={10} /> */}
     </div>
     </>
   );
