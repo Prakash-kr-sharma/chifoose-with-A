@@ -4,6 +4,8 @@ import payment from '@assets/images/payment/2.png';
 import img3 from '@assets/images/3.png';
 import img4 from '@assets/images/payment/4.png';
 import img5 from '@assets/images/payment/5.png';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faFacebookF, faInstagram, faLinkedin, faYoutube } from '@fortawesome/free-brands-svg-icons';
 
 const FooterComponent: React.FC = () => {
   return (
@@ -24,24 +26,22 @@ const FooterComponent: React.FC = () => {
               <ul className="d-flex footer-social">
                 <li>
                   <a href="#">
-                    {" "}
-                    <i className="fa-brands fa-facebook-f"></i>
+                  <FontAwesomeIcon icon={faFacebookF  as any} color='#f195b2'/>
                   </a>
                 </li>
                 <li>
                   <a href="#">
-                    {" "}
-                    <i className="fa-brands fa-youtube"></i>
+                  <FontAwesomeIcon icon={faYoutube  as any} color='#f195b2'/>
                   </a>
                 </li>
                 <li>
                   <a href="#">
-                    <i className="fa-brands fa-twitter"></i>
+                  <FontAwesomeIcon icon={faLinkedin  as any} color='#f195b2'/>
                   </a>
                 </li>
                 <li>
                   <a href="#">
-                    <i className="fa-brands fa-instagram"></i>
+                  <FontAwesomeIcon icon={faInstagram  as any} color='#f195b2'/>
                   </a>
                 </li>
               </ul>

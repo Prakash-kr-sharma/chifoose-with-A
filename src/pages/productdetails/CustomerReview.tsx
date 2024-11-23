@@ -97,10 +97,8 @@ const CustomerDetailsComponent: React.FC = () => {
                                  </div>
                                  <div className="d-flex align-items-center justify-content-between share-tab">
                                     <ul>
-                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} /> Reply </a></li>
-                                       <li>
-                                          <a href=""> <FontAwesomeIcon icon={faShareNodes} /> </a>
-                                       </li>
+                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} color='#f195b2'/> Reply </a></li>
+                                       <li><a href=""> <FontAwesomeIcon icon={faShareNodes} color='#f195b2'/> Share</a></li>
                                     </ul>
                                     <p>10 <FontAwesomeIcon icon={faThumbsUp} /> </p>
                                  </div>
@@ -134,11 +132,9 @@ const CustomerDetailsComponent: React.FC = () => {
                                     </p>
                                  </div>
                                  <div className="d-flex align-items-center justify-content-between share-tab">
-                                    <ul>
-                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} /> Reply </a></li>
-                                       <li>
-                                          <a href="">  <FontAwesomeIcon icon={faShareNodes} /> Share </a>
-                                       </li>
+                                 <ul>
+                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} color='#f195b2'/> Reply </a></li>
+                                       <li><a href=""> <FontAwesomeIcon icon={faShareNodes} color='#f195b2'/> Share</a></li>
                                     </ul>
                                     <p>16 <FontAwesomeIcon icon={faThumbsUp} /> </p>
                                  </div>
@@ -173,10 +169,8 @@ const CustomerDetailsComponent: React.FC = () => {
                                  </div>
                                  <div className="d-flex align-items-center justify-content-between share-tab">
                                     <ul>
-                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} /> Reply </a></li>
-                                       <li>
-                                          <a href="">  <FontAwesomeIcon icon={faShareNodes} /> Share </a>
-                                       </li>
+                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} color='#f195b2'/> Reply </a></li>
+                                       <li><a href=""> <FontAwesomeIcon icon={faShareNodes} color='#f195b2'/> Share</a></li>
                                     </ul>
                                     <p>10 <FontAwesomeIcon icon={faThumbsUp} /> </p>
                                  </div>
@@ -217,11 +211,9 @@ const CustomerDetailsComponent: React.FC = () => {
                                     </p>
                                  </div>
                                  <div className="d-flex align-items-center justify-content-between share-tab">
-                                    <ul>
-                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} /> Reply </a></li>
-                                       <li>
-                                          <a href="">  <FontAwesomeIcon icon={faShareNodes} /> Share </a>
-                                       </li>
+                                 <ul>
+                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} color='#f195b2'/> Reply </a></li>
+                                       <li><a href=""> <FontAwesomeIcon icon={faShareNodes} color='#f195b2'/> Share</a></li>
                                     </ul>
                                     <p>10 <FontAwesomeIcon icon={faThumbsUp} /> </p>
                                  </div>
@@ -262,11 +254,9 @@ const CustomerDetailsComponent: React.FC = () => {
                                     </p>
                                  </div>
                                  <div className="d-flex align-items-center justify-content-between share-tab">
-                                    <ul>
-                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} /> Reply </a></li>
-                                       <li>
-                                          <a href="">  <FontAwesomeIcon icon={faShareNodes} /> Share </a>
-                                       </li>
+                                 <ul>
+                                       <li><a href=""><FontAwesomeIcon icon={faCommentDots} color='#f195b2'/> Reply </a></li>
+                                       <li><a href=""> <FontAwesomeIcon icon={faShareNodes} color='#f195b2'/> Share</a></li>
                                     </ul>
                                     <p>10 <FontAwesomeIcon icon={faThumbsUp} /> </p>
                                  </div>
