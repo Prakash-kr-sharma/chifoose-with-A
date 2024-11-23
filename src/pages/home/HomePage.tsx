@@ -5,6 +5,8 @@ import mainbanner from '@assets/images/banner/main-banner.jpg';
 import CakeComponent from './CakeComponent';
 import OfferHomeComponent from './HomeOfferComponent';
 import BestSellerComponent from './BestSeller';
+import SectionFirstComponent from './SectionFirstComponent';
+import TabbedComponent from './TabbedComponent';
 
 const imageData = [
   {
@@ -39,9 +41,11 @@ const HomePage: React.FC = () => {
   return (
     <>
     <MainSlider imageData={imageData}/>
+    <SectionFirstComponent />
     <BestSellerComponent />
     <OfferHomeComponent />
     <CakeComponent />
+    <TabbedComponent />
     <div className="mt-5" style={{ marginLeft: '1%', marginRight: '1%' }}>
       {/* <h1>Responsive Table with Pagination</h1>
       <Table data={data} columns={columns} itemsPerPage={10} /> */}

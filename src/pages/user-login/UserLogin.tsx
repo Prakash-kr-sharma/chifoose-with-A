@@ -86,9 +86,8 @@ const UserLogin: React.FC<LoginModalProps> = ({ show, handleClose }) => {
           </div>
         </Form>
 
-        <div className="text-center mt-3">
-          <Link to="/forgot-password" className="text-decoration-none">Forgot Password?</Link>
-          <br />
+        <div className="text-center mt-2">
+          <Link to="/forgot-password float-start" className="text-decoration-none">Forgot Password?</Link>
           <Link to="/register" className="text-decoration-none">Sign Up</Link>
         </div>
       </Modal.Body>

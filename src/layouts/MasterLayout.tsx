@@ -1,6 +1,7 @@
 import React from 'react';
 import { Outlet } from 'react-router-dom';
 import MenuLayout from '@components/menu';
+import FooterComponent from '@components/footer/Footer';
 
 const MasterLayout: React.FC = () => {
 
@@ -10,6 +11,7 @@ const MasterLayout: React.FC = () => {
       <main>
         <Outlet />
       </main>
+      <FooterComponent />
     </div>
   );
 };

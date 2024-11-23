@@ -1,0 +1,12 @@
+export { default as LoginPage } from '@pages/login/LoginPage';
+export { default as RegisterPage } from '@pages/register/RegisterPage';
+export { default as HomePage } from '@pages/home/HomePage';
+export { default as ForgotPasswordPage } from '@pages/forgot-password/forgot-password';
+export { default as ProductDetailsPage } from '@pages/productdetails/ProductDetails';
+export { default as CheckoutPage } from '@pages/checkout/Checkout';
+export { default as CartPage } from '@pages/cart/cart';
+export { default as ProductPage } from '@pages/product/Product';
+export { default as ThankyouPage } from '@pages/thankyou/Thankyou';
+export { default as OrderPage } from '@pages/order/Order';
+export { default as UserProfilePage } from '@pages/userprofile/UserProfile';
+export { default as OrderCancelPage } from '@pages/ordercancel/OrderCancel';
