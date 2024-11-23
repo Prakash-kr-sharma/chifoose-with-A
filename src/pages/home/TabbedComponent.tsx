@@ -46,6 +46,30 @@ const TabbedComponent: React.FC = () => {
       price: "$20.00",
       salePrice: "$18.00",
     },
+    {
+      id: 5,
+      name: "Cupcake Builder",
+      category: "cake",
+      image: "https://cakeciouswp.bolvosites.com/demo1/wp-content/uploads/sites/14/2020/08/yonko-kilasi-Huxy4lSV-m4-unsplash.jpg",
+      price: "$20.00",
+      salePrice: "$18.00",
+    },
+    {
+      id: 6,
+      name: "Cupcake Builder",
+      category: "burger",
+      image: "https://cakeciouswp.bolvosites.com/demo1/wp-content/uploads/sites/14/2020/08/yonko-kilasi-Huxy4lSV-m4-unsplash.jpg",
+      price: "$20.00",
+      salePrice: "$18.00",
+    },
+    {
+      id: 4,
+      name: "Cupcake Builder",
+      category: "cake",
+      image: "https://cakeciouswp.bolvosites.com/demo1/wp-content/uploads/sites/14/2020/08/yonko-kilasi-Huxy4lSV-m4-unsplash.jpg",
+      price: "$20.00",
+      salePrice: "$18.00",
+    },
     // Add more products as needed
   ];
 
@@ -58,7 +82,6 @@ const TabbedComponent: React.FC = () => {
 
   return (
     <>
-    <h2>Our Menu</h2>
     <section className="product-data-fillter section">
       <div className="container-fluid">
         <div className="heading text-center">
@@ -68,22 +91,22 @@ const TabbedComponent: React.FC = () => {
           <div className="col-12">
             <ul id="filterOptions" className="d-flex align-items-center main-div gap-4 flex-wrap">
               <li className={activeCategory === "all" ? "active" : ""}>
-                <a href="#" onClick={() => handleMenuClick("all")} className="all primary-button">
+                <a onClick={() => handleMenuClick("all")} className="all primary-button">
                   All
                 </a>
               </li>
               <li className={activeCategory === "burger" ? "active" : ""}>
-                <a href="#" onClick={() => handleMenuClick("burger")} className="burger primary-button">
+                <a onClick={() => handleMenuClick("burger")} className="burger primary-button">
                   Burger
                 </a>
               </li>
               <li className={activeCategory === "pizza" ? "active" : ""}>
-                <a href="#" onClick={() => handleMenuClick("pizza")} className="pizza primary-button">
+                <a onClick={() => handleMenuClick("pizza")} className="pizza primary-button">
                   Pizza
                 </a>
               </li>
               <li className={activeCategory === "cake" ? "active" : ""}>
-                <a href="#" onClick={() => handleMenuClick("cake")} className="cake primary-button">
+                <a onClick={() => handleMenuClick("cake")} className="cake primary-button">
                   Cake
                 </a>
               </li>

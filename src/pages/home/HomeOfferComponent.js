@@ -1,9 +1,0 @@
-import { jsx as _jsx, jsxs as _jsxs, Fragment as _Fragment } from "react/jsx-runtime";
-import offer1 from '@assets/images/offer/banner-1.jpg';
-import offer2 from '@assets/images/offer/banner-2 (1).jpg';
-import offer3 from '@assets/images/offer/banner-3.jpg';
-import offer4 from '@assets/images/offer/banner-4.jpg';
-const OfferHomeComponent = () => {
-    return (_jsx(_Fragment, { children: _jsx("section", { className: "third-sec section", children: _jsx("div", { className: "container-fluid", children: _jsxs("div", { className: "row  align-items-center ", children: [_jsxs("div", { className: "col-lg-12 col-md-12 text-center", children: [_jsx("h4", { children: "Making People Happy" }), _jsx("h2", { className: "ps-section__title ps-section__title--full", children: "OFFER THIS WEEK" })] }), _jsx("div", { className: "col-lg-6 col-md-6", children: _jsx("div", { className: "ps-offer__overlay", children: _jsx("div", { className: "mid-img mt-3", children: _jsx("img", { src: offer1, alt: "" }) }) }) }), _jsx("div", { className: "col-lg-6 col-md-6", children: _jsxs("div", { className: "row", children: [_jsx("div", { className: "col-lg-6 col-md-6  col-6", children: _jsx("div", { className: "ps-offer__overlay", children: _jsx("div", { className: "mid-imgg mt-3", children: _jsx("img", { src: offer2, alt: "" }) }) }) }), _jsx("div", { className: "col-lg-6 col-md-6  col-6", children: _jsx("div", { className: "ps-offer__overlay", children: _jsx("div", { className: "mid-imgg mt-3", children: _jsx("img", { src: offer3, alt: "" }) }) }) }), _jsx("div", { className: "col-lg-12 col-md-12", children: _jsx("div", { className: "ps-offer__overlay", children: _jsx("div", { className: "mid-imggs mt-4", children: _jsx("img", { src: offer4, alt: "" }) }) }) })] }) })] }) }) }) }));
-};
-export default OfferHomeComponent;
