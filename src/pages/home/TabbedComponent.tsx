@@ -63,7 +63,7 @@ const TabbedComponent: React.FC = () => {
       salePrice: "$18.00",
     },
     {
-      id: 4,
+      id: 7,
       name: "Cupcake Builder",
       category: "cake",
       image: "https://cakeciouswp.bolvosites.com/demo1/wp-content/uploads/sites/14/2020/08/yonko-kilasi-Huxy4lSV-m4-unsplash.jpg",
@@ -91,22 +91,22 @@ const TabbedComponent: React.FC = () => {
           <div className="col-12">
             <ul id="filterOptions" className="d-flex align-items-center main-div gap-4 flex-wrap">
               <li className={activeCategory === "all" ? "active" : ""}>
-                <a onClick={() => handleMenuClick("all")} className="all primary-button">
+                <a onClick={() => handleMenuClick("all")} className="all primary-button cursor-pointer">
                   All
                 </a>
               </li>
               <li className={activeCategory === "burger" ? "active" : ""}>
-                <a onClick={() => handleMenuClick("burger")} className="burger primary-button">
+                <a onClick={() => handleMenuClick("burger")} className="burger primary-button cursor-pointer">
                   Burger
                 </a>
               </li>
               <li className={activeCategory === "pizza" ? "active" : ""}>
-                <a onClick={() => handleMenuClick("pizza")} className="pizza primary-button">
+                <a onClick={() => handleMenuClick("pizza")} className="pizza primary-button cursor-pointer">
                   Pizza
                 </a>
               </li>
               <li className={activeCategory === "cake" ? "active" : ""}>
-                <a onClick={() => handleMenuClick("cake")} className="cake primary-button">
+                <a onClick={() => handleMenuClick("cake")} className="cake primary-button cursor-pointer">
                   Cake
                 </a>
               </li>

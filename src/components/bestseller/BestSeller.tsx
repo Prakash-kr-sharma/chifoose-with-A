@@ -18,7 +18,6 @@ const BestSellerComponent: React.FC = () => {
 
                 <div className="decorated-cake align-items-center ">
                   <p>Decorated Chocolate Truffle Cake Half Kg Eggless</p>
-
                   <div className="d-flex justify-content-between align-items-center pt-2">
                     <div className="div">
                       <div className="product-cards">

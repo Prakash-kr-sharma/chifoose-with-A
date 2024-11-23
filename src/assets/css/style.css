@@ -5477,6 +5477,10 @@ left: 15px;
   cursor: pointer;
 }
 
+.cursor-pointer {
+  cursor: pointer;
+}
+
 .popup-address .form-group .form-control {
   border: 1px solid #dee2e6;
   font-weight: 400;

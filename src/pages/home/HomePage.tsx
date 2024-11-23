@@ -4,7 +4,7 @@ import MainSlider from '@components/main-slider';
 import mainbanner from '@assets/images/banner/main-banner.jpg';
 import CakeComponent from './CakeComponent';
 import OfferHomeComponent from './HomeOfferComponent';
-import BestSellerComponent from './BestSeller';
+import BestSellerComponent from '@components/bestseller/BestSeller';
 import SectionFirstComponent from './SectionFirstComponent';
 import TabbedComponent from './TabbedComponent';
 

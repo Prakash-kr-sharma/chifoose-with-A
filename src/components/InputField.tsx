@@ -7,6 +7,7 @@ interface InputFieldProps {
   onChange: (e: React.ChangeEvent<HTMLInputElement>) => void;
   error?: string;
   placeholder?: string;
+  readonly?: boolean;
 }
 
 const InputField: React.FC<InputFieldProps> = ({
@@ -16,6 +17,7 @@ const InputField: React.FC<InputFieldProps> = ({
   onChange,
   error,
   placeholder,
+  readonly = false
 }) => {
   return (
     <div className="mb-3">
@@ -30,6 +32,7 @@ const InputField: React.FC<InputFieldProps> = ({
         value={value}
         onChange={onChange}
         placeholder={placeholder}
+        readOnly ={readonly}
         required
       />
       {error && <div className="invalid-feedback">{error}</div>}

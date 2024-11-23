@@ -53,6 +53,7 @@ const UserLogin: React.FC<LoginModalProps> = ({ show, handleClose }) => {
             label="Email"
             type="email"
             value={email}
+            readonly={false}
             onChange={(e) => setEmail(e.target.value)}
             error={errors.email}
             placeholder="Enter your email"
