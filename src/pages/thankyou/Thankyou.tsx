@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCheckCircle } from "@fortawesome/free-solid-svg-icons";
 import thumbnail from "@assets/images/thumbnail1.jpg";
@@ -42,9 +43,9 @@ const ThankYouPage: React.FC = () => {
                   <strong>Express delivery (1–3 business days)</strong>
                 </div>
                 <div className="text-end">
-                  <a href="#" className="text-primary">
+                  <Link to="/order-detail" className="text-primary">
                     TRACK ORDER
-                  </a>
+                  </Link>
                 </div>
               </div>
 

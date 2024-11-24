@@ -10,3 +10,4 @@ export {default as  ThankyouPage} from '@pages/thankyou/Thankyou';
 export {default as  OrderPage} from '@pages/order/Order';
 export {default as  UserProfilePage} from '@pages/userprofile/UserProfile';
 export {default as  OrderCancelPage} from '@pages/ordercancel/OrderCancel';
+export {default as OrderDetailPage} from '@pages/order-detail/OrderDetails';

@@ -1,0 +1,49 @@
+/* Main timeline container */
+.timeline {
+    position: relative;
+    padding-left: 50px; /* Space for icons */
+  }
+  
+  /* Dashed vertical line */
+  .timeline-line {
+    width: 2px;
+    border-left: 2px dashed #808080; /* Gray dashed line */
+    position: absolute;
+    top: 0; /* Start from the top of the container */
+    bottom: 0; /* Stretch to the bottom of the container */
+    left: 18px; /* Position the line next to the icon */
+    z-index: -1; /* Ensure the line is behind the icons */
+  }
+  
+  /* Last item (remove the line for the last item) */
+  .timeline-line.last-line {
+    height: 50%; /* Line stops halfway for the last item */
+  }
+  
+  /* Timeline icon */
+  .timeline-icon {
+    width: 40px;
+    height: 40px;
+    z-index: 1;
+    position: relative;
+    background-color: #007bff; /* Primary color for the icon background */
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Content section */
+  .timeline-content {
+    margin-left: 60px; /* Adjust based on icon size */
+  }
+  
+  /* Optional: Center the icons */
+  .timeline-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px; /* Add space between each item */
+  }
+  

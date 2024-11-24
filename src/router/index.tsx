@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
 import  MasterLayout from '@layouts/MasterLayout';
 import ProtectedRoute from '@router/ProtectedRoute';
 import { LoginPage, RegisterPage, ForgotPasswordPage, HomePage, ProductPage, ProductDetailsPage,
-  CartPage, CheckoutPage, OrderPage, UserProfilePage, ThankyouPage, OrderCancelPage} from '@pages/index'
+  CartPage, CheckoutPage, OrderPage, UserProfilePage, ThankyouPage, OrderCancelPage, OrderDetailPage} from '@pages/index'
 
 const AppRouter: React.FC = () => {
   return (
@@ -20,6 +20,7 @@ const AppRouter: React.FC = () => {
           <Route element={<ProtectedRoute />}>
             <Route path="/checkout" element={<CheckoutPage />} />
             <Route path="/order" element={<OrderPage />} />
+            <Route path="/order-detail" element={<OrderDetailPage />} />
             <Route path='/user-profile' element={<UserProfilePage />}/>
             <Route path='/thank-you' element={<ThankyouPage />}/>
             <Route path='/order-cancel' element={<OrderCancelPage />}/>
