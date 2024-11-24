@@ -6,6 +6,7 @@ import img4 from '@assets/images/payment/4.png';
 import img5 from '@assets/images/payment/5.png';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFacebookF, faInstagram, faLinkedin, faYoutube } from '@fortawesome/free-brands-svg-icons';
+import { Link } from 'react-router-dom';
 
 const FooterComponent: React.FC = () => {
   return (
@@ -76,7 +77,7 @@ const FooterComponent: React.FC = () => {
 
                     <ul>
                       <li>
-                        <a href="#">Customer Support</a>
+                        <Link className='cursor-pointer' to="/contact">Customer Support</Link>
                       </li>
                       <li>
                         {" "}
