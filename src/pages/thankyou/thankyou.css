@@ -1,0 +1,8 @@
+.dashed-border {
+    border: 1px dashed #ccc;
+    margin: 10px 0;
+  }
+
+  .max-width {
+    width: 80%;
+  }

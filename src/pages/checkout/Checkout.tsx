@@ -1,9 +1,15 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCheck, faPen, faTrash  } from "@fortawesome/free-solid-svg-icons";
 import thumbnail from '@assets/images/thumbnail1.jpg';
 
 const CheckoutPage: React.FC = () => {
+  const navigate = useNavigate();
+  const navaigetUrl = () => {
+    navigate('/thank-you');
+  }
+
   return (
     <>
       <section className="checkout-new section">
@@ -284,7 +290,7 @@ const CheckoutPage: React.FC = () => {
                       </div>
                     </div>
                     <div className="button-group">
-                      <a href="#" className="primary-button mt-4 text-center">
+                      <a onClick={() => navaigetUrl()} className="primary-button mt-4 text-center">
                         Place Order
                       </a>
                     </div>
@@ -534,7 +540,7 @@ const CheckoutPage: React.FC = () => {
                       </div>
                       <div className="button-group">
                         <a
-                          href="#"
+                          onClick={() => navaigetUrl()}
                           className="primary-button  mt-4 text-center"
                         >
                           Place Order
