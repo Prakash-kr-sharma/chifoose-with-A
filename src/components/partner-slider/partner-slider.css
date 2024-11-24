@@ -1,0 +1,17 @@
+.swiper-button-next,
+.swiper-button-prev {
+  color: #000; /* Change arrow color */
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 20px; /* Adjust size */
+}
+
+.swiper-button-next {
+  right: 10px;
+}
+
+.swiper-button-prev {
+  left: 10px;
+}
