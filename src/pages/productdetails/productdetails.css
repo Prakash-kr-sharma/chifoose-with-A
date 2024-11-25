@@ -1,0 +1,122 @@
+/* Container for the entire gallery */
+.product-image-gallery {
+    width: 100%;
+    max-width: 1000px; /* You can adjust the max-width as needed */
+    margin: 0 auto;
+    text-align: center;
+  }
+  
+  /* Main image container with border */
+  .main-image {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+  
+  .image-container {
+    border: 1px solid #e0e0e0; /* Light gray border around the main image */
+    padding: 10px; /* Padding around the image inside the border */
+    background-color: #f9f9f9; /* Light background for the image container */
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 8px; /* Rounded corners for the border */
+  }
+  
+  /* Style for main image swiper */
+  .main-swiper img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    max-height: 500px; /* You can adjust this height */
+  }
+  
+  /* Thumbnail Swiper container */
+  .thumbnail-slider {
+    position: relative;
+    margin-top: 20px;
+  }
+  
+  /* Swiper slide for thumbnails */
+  .thumbs-swiper .swiper-slide {
+    width: auto;
+    height: 80px; /* Set a fixed height for thumbnails */
+  }
+  
+  .thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .thumbnail:hover {
+    opacity: 0.7;
+  }
+  
+  /* Swiper navigation buttons styling (default buttons) */
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: #007aff;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 50%;
+    padding: 10px;
+  }
+  
+  .swiper-button-next:hover,
+  .swiper-button-prev:hover {
+    background-color: rgba(255, 255, 255, 1);
+  }
+  
+  .swiper-button-next:disabled,
+  .swiper-button-prev:disabled {
+    background-color: rgba(255, 255, 255, 0.3);
+  }
+  
+  /* Ensure proper overflow behavior for thumbnail swiper */
+  .thumbs-swiper {
+    overflow: hidden; /* Hide extra thumbnails beyond 5 */
+    margin-bottom: 10px;
+  }
+  
+  /* Responsive Layout */
+  @media screen and (max-width: 768px) {
+    .product-image-gallery {
+      max-width: 100%;
+    }
+  
+    /* Adjust the thumbnail swiper to show only 4 thumbnails on medium screens */
+    .thumbs-swiper {
+      margin-bottom: 15px;
+    }
+  
+    .thumbnail {
+      height: 60px; /* Slightly smaller thumbnails for medium screens */
+    }
+  
+    /* Adjust for smaller screen sizes */
+    .main-swiper img {
+      max-height: 400px;
+    }
+  }
+  
+  @media screen and (max-width: 480px) {
+    /* Adjust the thumbnail swiper to show only 3 thumbnails on small screens */
+    .thumbs-swiper {
+      margin-bottom: 15px;
+    }
+  
+    .thumbnail {
+      height: 50px; /* Smaller thumbnails on smaller screens */
+    }
+  
+    .main-swiper img {
+      max-height: 300px; /* Adjust the main image height */
+    }
+  
+    /* Reduce spacing on smaller screens */
+    .thumbnail-slider {
+      margin-top: 10px;
+    }
+  }
+  
