@@ -1,0 +1,41 @@
+.image-magnifier-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.image-container {
+  position: relative;
+}
+
+.image {
+  width: 400px; /* Original image size, can be adjusted */
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.cursor-position {
+  position: absolute;
+  background-color: rgba(255, 0, 0, 0.7); /* Cursor square mask, red */
+  border: 2px solid white; /* Optional border for better visibility */
+  pointer-events: none;
+  z-index: 10;
+  /* Square shape defined in inline styles */
+}
+
+.magnifier {
+  pointer-events: none;
+  z-index: 10;
+  border-radius: 8px;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  width: 200px; /* Magnified view size */
+  height: 200px; /* Magnified view size */
+  border: 3px solid black;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  display: block; /* Ensure it only appears when isHovered is true */
+}
