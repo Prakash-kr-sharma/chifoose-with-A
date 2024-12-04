@@ -19,7 +19,7 @@ const MenuLayout: React.FC = () => {
 
   // Scroll event handler to manage sticky class
   const handleScroll = () => {
-    if (window.scrollY > 100) {
+    if (window.scrollY > 90) {
       setIsSticky(true);
     } else {
       setIsSticky(false);

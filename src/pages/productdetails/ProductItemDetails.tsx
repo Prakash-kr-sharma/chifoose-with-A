@@ -3,56 +3,9 @@ const ProductItemDetails:React.FC = () => {
     <>
       <section className="main-product-list section" id="main_section">
          <div className="tabs">
-            <div className="container-fluid">
+
                <div className="row ">
-                  <div className="col-md-12 col-lg-6 product-stikcy product-stikcy-tablet">
-                     <div className="row height-100-vh">
-                        <div className="col-md-3 p-0 ">
-                           <ul id="tabs-nav">
-                              <div className="multiple-items">
-                                 <div className="slider-item">
-                                    <li>
-                                       <a href="#tab1">
-                                       <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-12.jpg" />
-                                       </a>
-                                    </li>
-                                 </div>
-                                 <div className="slider-item">
-                                    <li>
-                                       <a href="#tab2"> <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-10.jpg" /></a>
-                                    </li>
-                                 </div>
-                                 <div className="slider-item" data-slide="3" data-video="video3">
-                                    <li>
-                                       <a href="#tab3"> <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-6.jpg" /></a>
-                                    </li>
-                                 </div>
-                                 <div className="slider-item">
-                                    <li>
-                                       <a href="#tab3"> <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-6.jpg" /></a>
-                                    </li>
-                                 </div>
-                              </div>
-                           </ul>
-                        </div>
-                        <div className="col-md-9 pr-0">
-                           <div id="tabs-content">
-                              <div id="tab1" className="tab-content">
-                                 <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-12.jpg" alt="Image Gallery" />
-                              </div>
-                              <div id="tab2" className="tab-content">
-                                 <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-6.jpg" alt="Image Gallery" />
-                              </div>
-                              <div id="tab3" className="tab-content">
-                                 <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-10.jpg" alt="Image Gallery" />
-                              </div>
-                              <div id="tab4" className="tab-content">
-                                 <img src="https://nouthemes.net/html/bakery/images/cake/img-cake-6.jpg" alt="Image Gallery" />
-                              </div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
+               
                   <div className="col-lg-6 col-md-12">
                      <div className="main-className">
                         <div className="free-icon d-flex">
@@ -227,7 +180,7 @@ const ProductItemDetails:React.FC = () => {
                      </div>
                   </div>
                </div>
-            </div>
+
          </div>
       </section>
     </>
