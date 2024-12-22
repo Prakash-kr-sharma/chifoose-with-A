@@ -29,15 +29,16 @@ export default defineConfig({
     },
   },
   build: {
-    minify: 'terser', // Enable Terser minification
-    sourcemap: false, // Optional: Disable sourcemaps in production
-    target: 'esnext', // Target modern JavaScript for better performance
-    cssCodeSplit: true, // Split CSS into separate files
+    outDir: path.resolve(__dirname, 'dist'), // Use absolute path to the dist folder
+    minify: 'terser', 
+    sourcemap: false,
+    target: 'esnext',
+    cssCodeSplit: true,
     rollupOptions: {
       output: {
         manualChunks(id) {
           if (id.includes('node_modules')) {
-            return 'vendor'; // Split vendor code into a separate chunk
+            return 'vendor';
           }
         },
         entryFileNames: '[name].[hash].js',
