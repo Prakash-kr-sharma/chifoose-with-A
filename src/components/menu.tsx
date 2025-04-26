@@ -99,7 +99,7 @@ const MenuLayout: React.FC = () => {
                         <Link to="/product-detail">Product Details</Link>
                       </li>
                       <li className="menu-item">
-                        <Link to="/products-listings">Product Listing</Link>
+                        <Link to="/products">Product Listing</Link>
                       </li>
                     </ul>
                   </li>
