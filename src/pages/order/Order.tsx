@@ -1,4 +1,5 @@
 import React from 'react';
+import './order.module.css';
 
 const OrderPage: React.FC = () => {
   return (

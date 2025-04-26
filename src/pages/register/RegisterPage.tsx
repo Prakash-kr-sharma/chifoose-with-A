@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import InputField from '@components/InputField';
 import Button from '@components/Button';
 import { useNavigate, Link } from 'react-router-dom';
-import './register.css';
+import './register.module.css';
 
 const RegisterPage: React.FC = () => {
   const [email, setEmail] = useState<string>('');

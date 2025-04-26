@@ -5,7 +5,7 @@ import { Navigation, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
-import './partner-slider.css';
+import './partner-slider.module.css';
 
 const PartnerSlider: React.FC = () => {
   return (
