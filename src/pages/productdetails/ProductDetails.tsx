@@ -22,11 +22,11 @@ const ProductDetailsPage: React.FC = () => {
   return (
     <>
       <div className="container-fluid">
-        <div className="row">
-          <div className="col-lg-6 col-md-12 col-sm-12">
+        <div className="row ">
+          <div className="col-lg-6 col-md-12 col-sm-12  sticky-gallery">
           <ProductImageGallery images={productImages} />
           </div>
-          <div className="col-lg-6 col-md-12 col-sm-12">
+          <div className="col-lg-6 col-md-12 col-sm-12 ">
           <ProductItemDetails />
           </div>
         </div>

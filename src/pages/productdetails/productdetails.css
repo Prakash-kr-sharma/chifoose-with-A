@@ -62,3 +62,18 @@
   width: auto; /* Allow each thumbnail to adjust based on its content */
   flex: 0 0 auto; /* Prevent thumbnails from stretching */
 }
+
+
+.sticky-gallery {
+  position: sticky;
+  top: 0; /* stays fixed until parent bottom */
+  height: 100%; /* allow full content height */
+  overflow: visible; /* don't cut content */
+
+  /* Hide scrollbar if needed */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.sticky-gallery::-webkit-scrollbar {
+  display: none;
+}
