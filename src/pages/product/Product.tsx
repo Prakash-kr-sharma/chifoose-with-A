@@ -14,7 +14,7 @@ const ProductPage: React.FC = () => {
       </section>
       <section className="choclate-section bg-white pb-5">
         <div className="container-fluid">
-          <div className="row">
+          <div className="row g-3">
             {Array.from({ length: 12 }).map((_, index) => (
               <div className="width-20 " key={index}>
                 <div className={styles.chocolateCake}>
